@@ -1,0 +1,6 @@
+{
+  "name": "Octobre Rose · AZ Mall Grand Oran",
+  "description": "Présentation interactive Octobre Rose organisée par AZ Communication à AZ Mall Grand Oran et AZ Mall Grand Mosta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
