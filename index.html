@@ -177,7 +177,9 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
 #s2 .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,5vw,72px);align-items:center}
 .challenge-copy{text-shadow:0 1px 14px rgba(255,245,248,.95),0 0 24px rgba(255,245,248,.78)}
 .challenge-copy .muted{color:var(--plum2)}
-.bekri{position:relative;display:inline-block;font-style:italic;font-weight:300;color:var(--rose-d)}
+#s2 .h-xl{font-weight:800}
+#s2 .slide-no{font-weight:800}
+.bekri{position:relative;display:inline-block;font-style:italic;font-weight:700;color:var(--rose-d)}
 .bekri svg{position:absolute;left:-4%;bottom:-.18em;width:108%;height:.4em;overflow:visible}
 .bekri path{fill:none;stroke:var(--rose);stroke-width:4;stroke-linecap:round;stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s var(--e) .9s}
 .in .bekri path{stroke-dashoffset:0}
@@ -189,10 +191,10 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
 @keyframes punchin{0%{opacity:0;transform:scale(1.55) translateX(-28px);filter:blur(8px)}100%{opacity:1;transform:none;filter:none}}
 .objective{border-radius:22px;background:linear-gradient(135deg,rgba(36,8,20,.64),rgba(90,22,52,.52));border:1px solid rgba(255,218,226,.34);backdrop-filter:blur(10px) saturate(145%);-webkit-backdrop-filter:blur(10px) saturate(145%);color:var(--powder);padding:24px 28px;position:relative;overflow:hidden;box-shadow:0 24px 50px -30px rgba(36,8,20,.6),inset 0 1px 0 rgba(255,255,255,.28)}
 .objective h3{font-size:12px;letter-spacing:.3em;font-weight:800;color:var(--rose-l);margin-bottom:10px}
-.objective p{font-family:var(--serif);font-size:clamp(16px,1.45vw,21px);line-height:1.35}
+.objective p{font-family:var(--serif);font-size:clamp(16px,1.45vw,21px);font-weight:700;line-height:1.35}
 .objective p + p{margin-top:8px}
-.proverb{margin-top:18px;font-family:'Amiri',serif;font-size:clamp(28px,3.1vw,46px);color:var(--rose-d);text-align:center;line-height:1.5;padding:10px 20px;border-radius:20px;background:linear-gradient(135deg,rgba(255,255,255,.32),rgba(255,218,226,.18));border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(8px) saturate(145%);-webkit-backdrop-filter:blur(8px) saturate(145%);box-shadow:0 18px 36px -24px rgba(194,27,77,.28),inset 0 1px 0 rgba(255,255,255,.78);text-shadow:0 1px 10px rgba(255,245,248,.9)}
-.challenge-text{margin-top:16px;max-width:64ch;font-size:clamp(15px,1.15vw,18px)}
+.proverb{margin-top:18px;font-family:'Amiri',serif;font-weight:700;font-size:clamp(28px,3.1vw,46px);color:var(--rose-d);text-align:center;line-height:1.5;padding:10px 20px;border-radius:20px;background:linear-gradient(135deg,rgba(255,255,255,.32),rgba(255,218,226,.18));border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(8px) saturate(145%);-webkit-backdrop-filter:blur(8px) saturate(145%);box-shadow:0 18px 36px -24px rgba(194,27,77,.28),inset 0 1px 0 rgba(255,255,255,.78);text-shadow:0 1px 10px rgba(255,245,248,.9)}
+.challenge-text{margin-top:16px;max-width:64ch;font-size:clamp(15px,1.15vw,18px);font-weight:700}
 .challenge-text + .challenge-text{margin-top:10px}
 
 /* ---------- 03 pilates ---------- */
@@ -525,6 +527,13 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
 .crop-frame.is-ruban .logo-slot{left:50%;top:24%;transform:translate(-50%,6px)}
 .support-card:hover .crop-frame.is-ruban .logo-slot,.support-card:focus-visible .crop-frame.is-ruban .logo-slot{transform:translate(-50%,0)}
 
+.crop-frame.is-mosta-screen{--ar:1.50;--h:clamp(225px,35vh,370px)}
+.crop-frame.is-mosta-screen img{width:100%;height:100%;left:0;top:0;object-fit:contain}
+.crop-frame.is-mosta-1er .logo-slot{left:34%;top:15%}
+.crop-frame.is-mosta-2e .logo-slot{right:9%;top:25%}
+.crop-frame.is-mosta-fronton .logo-slot{right:20%;top:16%}
+#mock-mosta-2e .support-stage{padding-top:0;padding-bottom:clamp(12px,2vh,22px);align-items:flex-start}
+
 .logo-slot{position:absolute;z-index:4;font-family:var(--sans);font-size:clamp(8px,.72vw,10.5px);font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fff;border:1.5px dashed rgba(255,255,255,.9);border-radius:8px;padding:5px 9px;background:rgba(43,15,30,.78);backdrop-filter:blur(4px);opacity:0;transform:translateY(6px);transition:opacity .35s var(--e),transform .35s var(--e);pointer-events:none;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .support-card:hover .logo-slot,.support-card:focus-visible .logo-slot{opacity:1;transform:none}
 
@@ -561,6 +570,10 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
 .c-list a:hover{color:var(--rose-l);text-decoration-color:var(--rose-l)}
 .c-list a svg{width:14px;height:14px;flex:none;fill:none;stroke:var(--rose-l);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .c-map{margin-top:4px;font-weight:700}
+.c-map + span{margin-top:8px}
+.mail-blur{display:inline-block;filter:blur(5px);-webkit-filter:blur(5px);user-select:none;transition:filter .3s var(--e)}
+.c-list a[href^="mailto:"]{gap:0}
+.c-list a[href^="mailto:"]:hover .mail-blur,.c-list a[href^="mailto:"]:focus-visible .mail-blur{filter:blur(0);-webkit-filter:blur(0);user-select:text}
 .back-top{margin-top:20px;display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(255,218,226,.5);background:rgba(36,8,20,.5);backdrop-filter:blur(12px);padding:11px 22px;border-radius:999px;font-size:11.5px;letter-spacing:.2em;font-weight:800;text-transform:uppercase;text-decoration:none;transition:all .3s;transform:translateZ(18px)}
 .back-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--e)}
 .back-top:hover{background:var(--powder);color:var(--plum)}
@@ -647,7 +660,7 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
   <a class="wordmark" href="#s1" aria-label="AZ Communication"><img class="wordmark-logo" src="/assets/aistudio/AZ_COM_BLANC_4412884b.png" alt="AZ Communication" decoding="async"></a>
   <div class="hud">
     <svg class="ring" viewBox="0 0 32 32" aria-hidden="true"><circle class="bg" cx="16" cy="16" r="14"/><circle class="fg" id="ringFg" cx="16" cy="16" r="14"/></svg>
-    <span id="counter" aria-live="polite">01 / 15</span>
+    <span id="counter" aria-live="polite">01 / 18</span>
     <button class="btn-present" id="presentBtn" type="button" title="Plein écran (touche F)">Mode présentation</button>
   </div>
 </header>
@@ -664,7 +677,7 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
   <div class="bg-shade" aria-hidden="true"></div>
   <div class="wrap">
     <div class="cover-copy">
-      <span class="eyebrow r">AZ | Communication · AZ Mall Grand Oran</span>
+      <span class="eyebrow r">AZ | Communication</span>
       <h1 class="cover-title" aria-label="Octobre Rose">
         <span class="line" data-split>OCTOBRE</span>
         <span class="line rose mask" style="--d:6"><span class="sheen">Rose</span></span>
@@ -1192,10 +1205,10 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
 </section>
 
 <!-- 09 SUPPORTS : TOTEM + GEANT -->
-<section class="slide dark" id="s9" data-title="Supports · Totem & géant" aria-label="Supports de communication : écran totem et écran géant">
+<section class="slide dark" id="s9" data-title="Supports Oran · Totem & géant" aria-label="Supports de communication AZ Mall Grand Oran : écran totem et écran géant">
   <div class="wrap">
     <div class="supp-head">
-      <div class="glass-head r"><span class="eyebrow r">01 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
+      <div class="glass-head r"><span class="eyebrow r">AZ Mall Grand Oran · 01 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
       <p class="muted supp-note r" style="--d:2">Survolez un support pour voir l'emplacement de votre logo.</p>
     </div>
     <div class="support-grid">
@@ -1221,14 +1234,14 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
       </figure>
     </div>
   </div>
-  <span class="slide-no">12 — Support de communication</span>
+  <span class="slide-no">12 — Supports AZ Mall Grand Oran</span>
 </section>
 
 <!-- 10 SUPPORTS : BANNER + SNAPUP -->
-<section class="slide dark" id="s10" data-title="Supports · Banner & snapup" aria-label="Supports de communication : banner et snapup">
+<section class="slide dark" id="s10" data-title="Supports Oran · Banner & snapup" aria-label="Supports de communication AZ Mall Grand Oran : banner et snapup">
   <div class="wrap">
     <div class="supp-head">
-      <div class="glass-head r"><span class="eyebrow r">02 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
+      <div class="glass-head r"><span class="eyebrow r">AZ Mall Grand Oran · 02 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
       <p class="muted supp-note r" style="--d:2">Survolez un support pour voir l'emplacement de votre logo.</p>
     </div>
     <div class="support-grid">
@@ -1254,14 +1267,14 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
       </figure>
     </div>
   </div>
-  <span class="slide-no">13 — Support de communication</span>
+  <span class="slide-no">13 — Supports AZ Mall Grand Oran</span>
 </section>
 
 <!-- 11 SUPPORTS : FRONTON + RUBAN -->
-<section class="slide dark" id="s11" data-title="Supports · Fronton & ruban" aria-label="Supports de communication : écran fronton et écran ruban">
+<section class="slide dark" id="s11" data-title="Supports Oran · Fronton & ruban" aria-label="Supports de communication AZ Mall Grand Oran : écran fronton et écran ruban">
   <div class="wrap">
     <div class="supp-head">
-      <div class="glass-head r"><span class="eyebrow r">03 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
+      <div class="glass-head r"><span class="eyebrow r">AZ Mall Grand Oran · 03 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
       <p class="muted supp-note r" style="--d:2">Survolez un support pour voir l'emplacement de votre logo.</p>
     </div>
     <div class="support-grid is-stack">
@@ -1287,7 +1300,106 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
       </figure>
     </div>
   </div>
-  <span class="slide-no">14 — Support de communication</span>
+  <span class="slide-no">14 — Supports AZ Mall Grand Oran</span>
+</section>
+
+<!-- 11b SUPPORTS MOSTA : ECRAN 1ER ETAGE + ECRAN 2EME ETAGE -->
+<section class="slide dark" id="s11b" data-title="Supports Mosta · Écrans étages" aria-label="Supports de communication AZ Mall Grand Mosta : écran 1er étage et écran 2ème étage">
+  <div class="wrap">
+    <div class="supp-head">
+      <div class="glass-head r"><span class="eyebrow r">AZ Mall Grand Mosta · 01 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
+      <p class="muted supp-note r" style="--d:2">Survolez un support pour voir l'emplacement de votre logo.</p>
+    </div>
+    <div class="support-grid">
+      <figure class="mock support-card r" id="mock-mosta-1er" style="--d:2" tabindex="0" role="button" aria-label="Agrandir : Écran 1er Étage — AZ Mall Grand Mosta">
+        <div class="support-bar"><span class="spec">Digital · 1er Étage</span><span class="zoom-hint">Agrandir ↗</span></div>
+        <div class="support-stage">
+          <div class="crop-frame is-mosta-screen is-mosta-1er">
+            <img src="/assets/aistudio/1er_etage_-_mosta_9f4018e9.png" alt="Écran 1er Étage — Octobre Rose AZ Mall Grand Mosta" loading="lazy" decoding="async">
+            <span class="logo-slot">Votre logo ici</span>
+          </div>
+        </div>
+        <figcaption><b>ÉCRAN 1ER ÉTAGE</b><span class="chip">Écran digital · LED</span></figcaption>
+      </figure>
+      <figure class="mock support-card r" id="mock-mosta-2e" style="--d:4" tabindex="0" role="button" aria-label="Agrandir : Écran 2ème Étage — AZ Mall Grand Mosta">
+        <div class="support-bar"><span class="spec">Digital · 2ème Étage</span><span class="zoom-hint">Agrandir ↗</span></div>
+        <div class="support-stage">
+          <div class="crop-frame is-mosta-screen is-mosta-2e">
+            <img src="/assets/aistudio/5_etage_-_mosta_4de7bbc9.png" alt="Écran 2ème Étage — Octobre Rose AZ Mall Grand Mosta" loading="lazy" decoding="async">
+            <span class="logo-slot">Votre logo ici</span>
+          </div>
+        </div>
+        <figcaption><b>ÉCRAN 2ÈME ÉTAGE</b><span class="chip">Écran suspendu · LED</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <span class="slide-no">15 — Supports AZ Mall Grand Mosta</span>
+</section>
+
+<!-- 11c SUPPORTS MOSTA : FRONTON + TOTEM -->
+<section class="slide dark" id="s11c" data-title="Supports Mosta · Fronton & totem" aria-label="Supports de communication AZ Mall Grand Mosta : écran fronton et écran totem">
+  <div class="wrap">
+    <div class="supp-head">
+      <div class="glass-head r"><span class="eyebrow r">AZ Mall Grand Mosta · 02 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
+      <p class="muted supp-note r" style="--d:2">Survolez un support pour voir l'emplacement de votre logo.</p>
+    </div>
+    <div class="support-grid">
+      <figure class="mock support-card r" id="mock-mosta-fronton" style="--d:2" tabindex="0" role="button" aria-label="Agrandir : Écran Fronton — AZ Mall Grand Mosta">
+        <div class="support-bar"><span class="spec">Entrée · AZ Mall Grand Mosta</span><span class="zoom-hint">Agrandir ↗</span></div>
+        <div class="support-stage">
+          <div class="crop-frame is-mosta-screen is-mosta-fronton">
+            <img src="/assets/aistudio/fronton_-_mosta_9546a2fc.png" alt="Écran Fronton d'entrée — Octobre Rose AZ Mall Grand Mosta" loading="lazy" decoding="async">
+            <span class="logo-slot">Votre logo ici</span>
+          </div>
+        </div>
+        <figcaption><b>ÉCRAN FRONTON</b><span class="chip">Façade · Arche d'entrée</span></figcaption>
+      </figure>
+      <figure class="mock support-card r" id="mock-mosta-totem" style="--d:4" tabindex="0" role="button" aria-label="Agrandir : Écran Totem — AZ Mall Grand Mosta">
+        <div class="support-bar"><span class="spec">Digital · Intérieur</span><span class="zoom-hint">Agrandir ↗</span></div>
+        <div class="support-stage">
+          <div class="crop-frame is-totem fade-l">
+            <img src="/assets/aistudio/TOTEM_OCT_db77403d.png" alt="Écran Totem digital — Octobre Rose AZ Mall Grand Mosta" loading="lazy" decoding="async">
+            <span class="logo-slot">Votre logo ici</span>
+          </div>
+        </div>
+        <figcaption><b>ÉCRAN TOTEM</b><span class="chip">Portrait · 9:16 digital</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <span class="slide-no">16 — Supports AZ Mall Grand Mosta</span>
+</section>
+
+<!-- 11d SUPPORTS MOSTA : BANNER + SNAPUP -->
+<section class="slide dark" id="s11d" data-title="Supports Mosta · Banner & snapup" aria-label="Supports de communication AZ Mall Grand Mosta : banner et snapup">
+  <div class="wrap">
+    <div class="supp-head">
+      <div class="glass-head r"><span class="eyebrow r">AZ Mall Grand Mosta · 03 / 03</span><h2 class="h-l"><span class="mask" style="--d:1"><span>Support de <i>communication</i></span></span></h2></div>
+      <p class="muted supp-note r" style="--d:2">Survolez un support pour voir l'emplacement de votre logo.</p>
+    </div>
+    <div class="support-grid">
+      <figure class="mock support-card r" id="mock-mosta-banner" style="--d:2" tabindex="0" role="button" aria-label="Agrandir : Banner — AZ Mall Grand Mosta">
+        <div class="support-bar"><span class="spec">Signalétique · Mobile</span><span class="zoom-hint">Agrandir ↗</span></div>
+        <div class="support-stage">
+          <div class="crop-frame is-banner fade-l">
+            <img src="/assets/aistudio/BANNER_OCT_278461b9.png" alt="Banner — Octobre Rose AZ Mall Grand Mosta" loading="lazy" decoding="async">
+            <span class="logo-slot">Votre logo ici</span>
+          </div>
+        </div>
+        <figcaption><b>BANNER</b><span class="chip">Roll-up vertical</span></figcaption>
+      </figure>
+      <figure class="mock support-card r" id="mock-mosta-snapup" style="--d:4" tabindex="0" role="button" aria-label="Agrandir : Snapup — AZ Mall Grand Mosta">
+        <div class="support-bar"><span class="spec">Photocall · Stand</span><span class="zoom-hint">Agrandir ↗</span></div>
+        <div class="support-stage">
+          <div class="crop-frame is-snapup">
+            <img src="/assets/aistudio/SNAPUP_OCT_a57db08e.png" alt="Snapup — Octobre Rose AZ Mall Grand Mosta" loading="lazy" decoding="async">
+            <span class="logo-slot">Votre logo ici</span>
+          </div>
+        </div>
+        <figcaption><b>SNAPUP</b><span class="chip">Structure tendue</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <span class="slide-no">17 — Supports AZ Mall Grand Mosta</span>
 </section>
 
 <!-- 12 MERCI -->
@@ -1305,18 +1417,20 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
         </div>
         <h2><span class="mask" style="--d:2"><span>Merci</span></span><span class="mask" style="--d:3"><span><i>à vous</i></span></span></h2>
       </div>
-      <p class="merci-sub r" style="--d:5">AZ MALL<span>·</span>GRAND ORAN</p>
+      <p class="merci-sub r" style="--d:5">AZ MALL GRAND ORAN<span>-</span>AZ MALL GRAND MOSTA</p>
     </div>
 
     <div class="contact-glass r" style="--d:6" aria-label="Coordonnées et réseaux sociaux">
       <div class="c-col">
         <div class="c-head">
           <span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></span>
-          <h3>Adresse</h3>
+          <h3>Adresses</h3>
         </div>
         <div class="c-list">
-          <span>Daya Morsli, Lots 80 &amp; 81,<br>Lotissement 02, Es-Senia,<br>31000 Oran</span>
-          <a class="c-map" href="https://www.google.com/maps/search/?api=1&query=Daya+Morsli+Es-Senia+31000+Oran" target="_blank" rel="noopener noreferrer">Voir sur la carte ↗</a>
+          <span><strong>AZ Mall Grand Oran :</strong> Daya Morsli, Lots 80 &amp; 81, Lotissement 02, Es-Senia, 31000 Oran</span>
+          <a class="c-map" href="https://www.google.com/maps/search/?api=1&query=Daya+Morsli+Es-Senia+31000+Oran" target="_blank" rel="noopener noreferrer">Oran sur la carte ↗</a>
+          <span><strong>AZ Mall Grand Mosta :</strong> Rue Kadri A.E.K, Mostaganem 27000, Algeria</span>
+          <a class="c-map" href="https://www.google.com/maps/search/?api=1&query=Rue+Kadri+A.E.K+Mostaganem+27000+Algeria" target="_blank" rel="noopener noreferrer">Mostaganem sur la carte ↗</a>
         </div>
       </div>
 
@@ -1339,10 +1453,10 @@ nav.dots button:hover::after,nav.dots button:focus-visible::after{opacity:1;tran
           <h3>E-mail</h3>
         </div>
         <div class="c-list">
-          <a href="mailto:lamine.lebaili@azhotels.dz">lamine.lebaili@azhotels.dz</a>
-          <a href="mailto:Hind.Bourouz@azhotels.dz">Hind.Bourouz@azhotels.dz</a>
-          <a href="mailto:serine.fellah@azhotels.dz">serine.fellah@azhotels.dz</a>
-          <a href="mailto:nesrine.doum@azhotels.dz">nesrine.doum@azhotels.dz</a>
+          <a href="mailto:lamine.lebaili@azhotels.dz"><span class="mail-blur">lamine.lebaili</span>@azhotels.dz</a>
+          <a href="mailto:Hind.Bourouz@azhotels.dz"><span class="mail-blur">Hind.Bourouz</span>@azhotels.dz</a>
+          <a href="mailto:serine.fellah@azhotels.dz"><span class="mail-blur">serine.fellah</span>@azhotels.dz</a>
+          <a href="mailto:nesrine.doum@azhotels.dz"><span class="mail-blur">nesrine.doum</span>@azhotels.dz</a>
         </div>
       </div>
 
